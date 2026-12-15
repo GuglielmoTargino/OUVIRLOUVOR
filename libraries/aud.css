@@ -1,39 +1,26 @@
 @charset "UTF-8";
 
 body{
-    width: auto;
-    margin: 0px;
-    padding: 0px;
+     display: flex;
+    flex-wrap: wrap;
     background-color: rgb(123,104,238);   
 }
-header{
-    position: absolute;
+header {
     width: 100%;
-    top: 20px;
+    margin-top: 20px;
 }
 
-div#principal{
-    width: 730px;
-    background-color: white;
-    box-shadow:  0 0 2em rgb(124, 120, 120);
-    padding-top: 10px;
-    border-radius: 8px;
-}
 
-footer{
+
+footer {
     width: 100%;
     background-color: rgb(202, 195, 195);
-    position: absolute;
-    clear: both;
     border-top: 1px solid red;
     border-bottom: 1px solid red;
     text-align: center;
-   padding-top: 10px;
-   padding-bottom: 10px;
+    padding: 10px 0;
     margin-top: 30px;
-   
 }
-
 ul{
     margin: 0px;
     padding: 0px;
@@ -52,7 +39,7 @@ nav li{
     border: 1px solid rgb(221, 218, 14);  
     border-radius: 8px; 
     background-color: rgb(221, 220, 216);
-    font-size: 20px;        
+    font-size: 15px;        
 }
 
 nav li:hover{
@@ -67,6 +54,22 @@ a{
 div#botao-menu img#bot-menu{
     float: right;
     position: relative;
+   
+}
+
+aside {
+
+    width: 30%;
+    background-color: aqua;
+    border-radius: 8px;
+    border: 2px solid brown;
+    padding: 10px;
+    box-sizing: border-box;
+
+}
+
+main{
+    width: 70%;
    
 }
 

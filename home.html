@@ -4,7 +4,7 @@
 <head><!--nesse head se colocam as metatags para comportamento do site-->
     <meta charset="UTF-8"> 
     <link rel="icon" href="elementos/icone_ric2.ico">
-    <title>RIC JD. ANGELA</title>
+    <title>Ouvir Louvor</title>
 
     <!--1ª meta para motor de busca do google até 160 caracteres-->
     <meta name="description" content="Somos um grupo da Igreja de Cristo Internacional de São Paulo-SP 
@@ -16,10 +16,7 @@
 
     <!-- meta para configurar as função responsiva-->
     <meta name="viewport" content=" width=device--width, initial-scale=1">
-    <link rel="stylesheet" href="libraries/aud.css">  
-    <script src="libraries/jquery-3.7.1.min.js"></script> 
-    <script src="libraries/javascript.js"></script>
-      
+    <link rel="stylesheet" href="libraries/home.css"> 
 
 </head>
 <style>
@@ -33,13 +30,13 @@
 
 <body>
    
+   
         <header id="fachada">
             <nav>
                 <ul>
-                    <li><a href="home.html">Home</a></li>
-                    <li><a href="home.html">Info</a></li>
-                    <li><a href="home.html">Videos</a></li>
-                    <li><a href="home.html">Contato</a></li>
+                    <li><a href="home.html">Seleção por Repertório</a></li>
+                    <li><a href="home.html">Ouvir Todas</a></li>
+                
                 </ul>
             </nav> 
             <div id="botao-menu">
@@ -48,116 +45,47 @@
                     
         </header>
 
-        <hgroup>
+ 
+             <main>
+
+           <hgroup>
             <h1>Louvores Gravados nos Cultos| ICISP SUL.</h1>
             <h2>Escolha na lista abaixo e curta!</h2>
-        </hgroup>
-      
+            </hgroup>
 
-       
-        
+              <img id="logo_pagina" src="elementos/radio2.png">           
             
+                <figure id="moldura">
 
-        <div id="principal">
-            <img id="logo_pagina" src="elementos/radio2.png">           
-            
-            <figure id="moldura">
+                    <h3>Minha Playlist</h3>
+
+                    <audio id="musica" controls>
+                    <source src="2009-lovers-carvings-bibio.mp3" type="audio/mpeg">
+                    </audio>
+                    <br>
+                    <button onclick="anterior()">⏮ Anterior</button>
+                    <button onclick="proxima()">⏭ Próxima</button>
+
+                 <p id="status">Faixa 1</p>
+                 </figure> 
+            </main>
+
+              <aside>
+              <h3>Conteúdo relacionado</h3>
+              <p>Informações complementares.</p>
+
+              </aside>
 
 
-                <h3>Minha Playlist</h3>
-
-    <audio id="musica" controls>
-        <source src="2009-lovers-carvings-bibio.mp3" type="audio/mpeg">
-    </audio>
-    <br>
-        <button onclick="anterior()">⏮ Anterior</button>
-        <button onclick="proxima()">⏭ Próxima</button>
-
-    <p id="status">Faixa 1</p>
-
-    <script>
-        const playlist = [
-            "2009-lovers-carvings-bibio.mp3",
-            "FILE000020261213.mp3",
-            "2009-lovers-carvings-bibioCopia.mp3",
-            "FILE000020261213Copia.mp3"
-            
-        ];
-
-        let atual = 0;
-
-        const audio = document.getElementById("musica");
-        const status = document.getElementById("status");
-
-        audio.addEventListener("ended", function() {
-
-            atual++;
-
-            if (atual < playlist.length) {
-
-                audio.src = playlist[atual];
-                audio.load();
-
-                status.textContent = "Faixa " + (atual + 1);
-
-                audio.play().catch(erro => {
-                    console.log("Erro ao reproduzir:", erro);
-                });
-
-            } else {
-                status.textContent = "Playlist finalizada!";
-            }
-
-        });
-
-        audio.addEventListener("error", function() {
-            console.log("Erro ao carregar:", playlist[atual]);
-        });
-
-        function trocarMusica() {
-
-            audio.src = playlist[atual];
-
-            status.textContent = "Faixa " + (atual + 1);
-
-            audio.play().catch(erro => {
-                console.log("Erro:", erro);
-            });
-        }
-
-        function proxima() {
-
-            if (atual < playlist.length - 1) {
-                atual++;
-                trocarMusica();
-            }
-        }
-
-        function anterior() {
-
-            if (atual > 0) {
-                atual--;
-                trocarMusica();
-            }
-        }
-
-    </script>
-            </figure> 
+              <footer id="rodape">
+               Igreja em Casa JD. Ângela-zona sul SP, é parte da Igreja de Cristo Internacional de São Paulo-Brasil. Todo e qualquer 
+               conteúdo neste site é exclusivo. E por motivo de direito de imagem, é expressamente proibido seu uso mesmo que parcial por terceiros.<br/>
+              <a href="http://icoc.org.br" target=" blank">Site oficial ICOC-SP</a>
+             </footer>
 
             
-
-            <a href="home.html"><img id="botao-voltar" src="elementos/botao_voltar.png"></a>
-
-
-        </div>    
-        
-       
-        
-        <footer id="rodape">
-            Igreja em Casa JD. Ângela-zona sul SP, é parte da Igreja de Cristo Internacional de São Paulo-Brasil. Todo e qualquer 
-            conteúdo neste site é exclusivo. E por motivo de direito de imagem, é expressamente proibido seu uso mesmo que parcial por terceiros.<br/>
-            <a href="http://icoc.org.br" target=" blank">Site oficial ICOC-SP</a>
-        </footer>
-  
+    <script src="libraries/jquery-3.7.1.min.js"></script>
+    <script src="libraries/javascript.js"></script>
+    <script src="libraries/audioscript.js"></script>
 </body>
 </html>

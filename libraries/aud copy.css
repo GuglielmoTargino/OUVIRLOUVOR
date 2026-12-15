@@ -4,7 +4,7 @@ body{
     width: auto;
     margin: 0px;
     padding: 0px;
-    background-color: rgb(76, 233, 233);   
+    background-color: rgb(123,104,238);   
 }
 header{
     position: absolute;
@@ -52,7 +52,7 @@ nav li{
     border: 1px solid rgb(221, 218, 14);  
     border-radius: 8px; 
     background-color: rgb(221, 220, 216);
-    font-size: 20px;        
+    font-size: 15px;        
 }
 
 nav li:hover{
@@ -68,6 +68,18 @@ div#botao-menu img#bot-menu{
     float: right;
     position: relative;
    
+}
+
+aside {
+
+    width:30%;
+
+}
+
+main{
+    width: 70%;
+    float: right;
+    position: relative;
 }
 
 /*smart phone ===================================================*/

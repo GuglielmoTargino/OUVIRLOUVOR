@@ -1,327 +1,322 @@
 @charset "UTF-8";
 
 body{
-    margin: 0px;
-    padding: 0px;
-    background-color: rgb(173, 196,222);
-
+     display: flex;
+    flex-wrap: wrap;
+    background-color: rgb(123,104,238);   
 }
-
- h2{
-    text-align: center;
-}
-
-div#interface h1{
-    text-align: center;
-    }
-
-
-img#icone{
-    border-radius: 4px;
-} 
-
-nav#menu h1{
-    display: none;
-}
-
-nav#menu li:hover{
-    background-color: rgb(201, 29, 29);    
-}
-
-nav#menu a{
-    color: rgb(1, 6, 10);
-    text-decoration: none;
-}
-
-nav#menu a:hover{
-    color: white;
-    text-decoration: overline;    
-}
-
-figure.foto-legenda img{
+header {
     width: 100%;
-    height: 100%;       
+    margin-top: 20px;
 }
 
-footer{
+
+
+footer {
     width: 100%;
     background-color: rgb(202, 195, 195);
-    position: absolute;
-    clear: both;
     border-top: 1px solid red;
     border-bottom: 1px solid red;
     text-align: center;
-   padding-top: 10px;
-   padding-bottom: 10px;
+    padding: 10px 0;
     margin-top: 30px;
+}
+ul{
+    margin: 0px;
+    padding: 0px;
+    list-style: none;   
+}
+
+nav{
+    float: left;  
+    background-color: rgb(17, 22, 22);
+    margin-top: 10px;
+    color: rgb(121, 111, 214);
+    text-align: center
+}
+
+nav li{   
+    border: 1px solid rgb(221, 218, 14);  
+    border-radius: 8px; 
+    background-color: rgb(221, 220, 216);
+    font-size: 15px;        
+}
+
+nav li:hover{
+    background-color: yellow;
+}
+
+a{
+    color: rgb(63, 41, 7);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+div#botao-menu img#bot-menu{
+    float: right;
+    position: relative;
    
 }
 
-/* Para celulares pequenos ================================================*/
-@media (max-width: 480px) {
-    
-    /* div master principal box-shadow:  0 0 2em rgb(102, 104, 212);*/
-    div#interface{
-        width: 400px;
-        background-color: rgb(182, 238, 226);
-        margin: 5px auto 5px auto;        
-        padding: 5px 5px 5px 5px;
-        border-radius: 2px;
+aside {
+
+    width: 30%;
+    background-color: aqua;
+    border-radius: 8px;
+    border: 2px solid brown;
+    padding: 10px;
+    box-sizing: border-box;
+
+}
+
+main{
+    width: 70%;
+   
+}
+
+/*smart phone ===================================================*/
+@media only screen and (max-width: 480px){
+    nav{width: 100%; height: 55px; padding-top: 4px;}
+    nav li{
+        position: relative;
+        float: right;
+        display:none;
+        top: 55px;
+        width: 11%;
+        height: 35px;
+        color: rgb(15, 15, 15);
+        background-color: rgb(193, 197, 197);
+        margin: 2px;
+        padding-right: 10px;
         }
+
+    div#principal{
+            width: 380px;  
+            margin: 4px auto 4px auto;      
+        }
+
+    div#botao-menu img#bot-menu{       
+    top: -50px;
+    right: 50px;    
+    }
+
+    img#logo_pagina{        
+        top: -100px;
+        left: -10px; 
+        max-width: 150px; 
+}
+
+    img#bot-menu{
+    max-width: 60px;
+    }
+
+
+    figure#moldura{    
+    position: relative;
+    border: 8px solid hsl(0, 22%, 96%);       
+    box-shadow:  0 0 1em rgb(198, 209, 47);  
+    width:338px;
+    height: 308px;
+    right: 26px;   
+    margin-top: 200px;
+    margin-bottom: 50px;
+    background-color: rgb(144, 144, 146);   
+    }
+
+    figure#moldura img{
+    position: relative;
+    right: 0px;
+    top: 0px; 
+    }
+
+    h1{
+    margin-top: 50px;
+    font-size: 16px;
+    }
+
+    h2{
+    font-size: 14px;
+    }
+    p{      
+    font-size: 12px;         
+    }    
+
+    img#botao-voltar{
+    position: relative;
+    left: 150px;
+    }
+
+    a{
+        font-size: 14px;
+    }
+}
+
+
+/* tablet =============================================================*/
+@media only screen and (min-width: 481px) and (max-width: 767px){
+    nav{width: 100%; height: 60px; padding-top: 15px;}
+    nav li{
+        position: relative;
+        float: right;
+        display:none;
+        top: 60px;
+        width: 13%;
+        height: 35px;
+        color: rgb(15, 15, 15);
+        background-color: rgb(201, 201, 194);
+        margin: 2px;
+        padding-right: 2px;
+        text-align: center;
+    }
+
+    div#principal{
+            width: 720px;  
+            margin: 10px auto 10px auto;      
+    }
+
+    div#botao-menu img#bot-menu{       
+        top: -65px;
+        right: 50px;
+    }
+
+    img#bot-menu{
+        max-width: 70px;
+        }
+
+        img#logo_pagina{
+            top: -118px;
+            left: 20px; 
+            max-width: 215px;  
+    }
+
+    figure#moldura{    
+        position: relative;
+        border: 8px solid hsl(0, 22%, 96%);       
+        box-shadow:  0 0 1em rgb(95, 141, 34);  
+        width: 640px;
+        height: 580px;
+        left: 0px;    
+        margin-top: 200px;
+        margin-bottom: 50px;
+        background-color: rgb(144, 144, 146);   
+    }
     
-    div#interface h1{
+    figure#moldura img{
+        position: relative;
+        right: 0px;
+        top: 0px;    
+    }
+
+    h1{
         margin-top: 50px;
-        }
-
-    /*div da img_cristo*/
-    div#imagem-cristo{    
-        width: 320px; 
-        height: 120px; 
-        padding-top: 10px;
-        margin-top: 10px;
-        margin-bottom: -40px;
+        font-size: 21px;
     }
 
-    img#icone{
+    h2{
+        font-size: 19px;
+    }
+
+    p{      
+        font-size: 13px;         
+    }
+
+    img#botao-voltar{
         position: relative;
-        max-width: 370px;
-        left: 18px;
-
-    }
-    header#cabecalho h1{
-        font-family: Arial, Helvetica, sans-serif, sans-serif;
-        font-size: 15pt;
-        color: rgb(90, 87, 87);
-        text-shadow: 1px 1px 1px rgb(240, 204, 204);
-        padding: 0px;
-        margin-bottom: 0px;
+        left: 310px;
     }
 
-     /*FORMATAÇÃO DO bloco MENU */
-    nav#menu{
-        display: block;
+    a{
+        font-size: 18px;
     }
-    nav#menu ul{
-        list-style: none;
-        text-transform: uppercase;   
-        position:relative;
-        top: -190px;
-        left: -10px;     
+}
+
+/*desktop    =====================================================================*/
+@media only screen and (min-width: 768px){
+    nav{width: 100%; height: 80px; }
+    nav li{ float: right; width: 75px;  padding:10px; margin: 15px 13px; }    
+
+    div#botao-menu img#bot-menu{
+        display: none;
+        top: -80px;
+        right: 30px;
+       }
+
+    div#principal{
+        width: 720px;  
+        margin: 10px auto 10px auto;      
     }
 
-    nav#menu li{
-        display: inline-block;
-        background-color: rgb(181, 165, 204);
-        padding: 6px;
-        margin: 3px;
-        transition: 1s;
-        border-radius: 4px;
-       
+    img#logo_pagina{
+            top: -108px;
+            left: -10px; 
+            max-width: 215px; 
+            max-height: 170px;   
     }
 
-     /* formatação de foto com legenda>> foto membros grupo*/
-    figure.foto-legenda {
+    figure#moldura{    
         position: relative;
-        border: 2px solid hsl(0, 22%, 96%);
-        box-shadow:  0 0 1em rgb(172, 115, 115);  
-        width: 380px;
-        height: 285px;
-        left: -32px;
+        border: 8px solid hsl(0, 22%, 96%);       
+        box-shadow:  0 0 1em rgb(60, 46, 182);  
+        width: 640px;
+        height: 582px;
+        left:-10px;
+        margin-top: 200px;
+        margin-bottom: 50px;
+        background-color: rgb(144, 144, 146); 
+              
     }
-
-    p{
-        text-align: justify;
-        text-indent: 12px;
-        font-family: Arial, Helvetica, sans-serif;
-        font-size: 16px;    
-    }
-
-     h2{
-        font-size: 20px;
-    }
-    
     
   
-}
 
-
-/* Para celulares médios=============================================================== */
-@media (min-width: 481px) and (max-width: 767px) {
-
-    /* div master principal box-shadow:  0 0 2em rgb(102, 104, 212);*/
-    div#interface{
-        width: 470px;
-        background-color: rgb(182, 238, 226);
-        margin: 5px auto 5px auto;        
-        padding: 5px 5px 5px 5px;
-        border-radius: 2px;
-        }
-    
-    div#interface h1{
-        margin-top: 50px;
-        }
-
-    /*div da img_cristo*/
-    div#imagem-cristo{    
-        width: 470px;
-        height: 120px;
-        padding-top: 10px;
-        margin-top: 10px;
-        margin-bottom: -40px;
+    p{      
+      font-size: 14px;         
     }
 
-    img#icone{
+    img#botao-voltar{
         position: relative;
-        max-width: 450px;
         left: 10px;
-
-    }
-    header#cabecalho h1{
-        font-family: Arial, Helvetica, sans-serif, sans-serif;
-        font-size: 15pt;
-        color: rgb(90, 87, 87);
-        text-shadow: 1px 1px 1px rgb(240, 204, 204);
-        padding: 0px;
-        margin-bottom: 0px;
     }
 
-     /*FORMATAÇÃO DO bloco MENU */
-    nav#menu{
-        display: block;
-    }
-    nav#menu ul{
-        list-style: none;
-        text-transform: uppercase;   
-        position:relative;
-        top: -190px;
-        left: -10px;     
-    }
-
-    nav#menu li{
-        display: inline-block;
-        background-color: rgb(181, 165, 204);
-        padding: 6px;
-        margin: 3px;
-        transition: 1s;
-        border-radius: 4px;
-       
-    }
-
-     /* formatação de foto com legenda>> foto membros grupo*/
-    figure.foto-legenda {
-        position: relative;
-        border: 2px solid hsl(0, 22%, 96%);
-        box-shadow:  0 0 1em rgb(172, 115, 115);  
-        width: 430px;
-        height: 322px;
-        left: -20px;
-    }
-
-    p{
-        text-align: justify;
-        text-indent: 12px;
-        font-family: Arial, Helvetica, sans-serif;
-        font-size: 16px;    
-    }
-
-     h2{
-        font-size: 20px;
+    h1{
+        margin-top: 50px;
+        font-size: 25px;
     }
     
-}
-
-
-/* Para PCs e tablets  @media (min-width: 768px) and (max-width: 1365px)======================================================================*/
-@media (min-width: 768px) {
-
-    /* div master principal box-shadow:  0 0 2em rgb(102, 104, 212);*/
-    div#interface{
-        width: 748px;
-        background-color: rgb(182, 238, 226);
-        margin: 5px auto 5px auto;        
-        padding: 10px 10px 10px 10px;
-        border-radius: 4px;
-        }
-    
-    div#interface h1{
-        margin-top: 52px;
-        }
-
-    /*div da img_cristo*/
-    div#imagem-cristo{    
-        width: 758px;
-        height: 140px; 
-        padding-top: 10px;
-        margin-top: 10px;
-        margin-bottom: -40px;
+    h2{
+        font-size: 23px;
     }
 
-    img#icone{
+    img#botao-voltar{
         position: relative;
-        max-width: 500px;
-        left: 130px;
-
-    }
-    header#cabecalho h1{
-        font-family: Arial, Helvetica, sans-serif, sans-serif;
-        font-size: 20pt;
-        color: rgb(90, 87, 87);
-        text-shadow: 1px 1px 1px rgb(240, 204, 204);
-        padding: 0px;
-        margin-bottom: 0px;
-    }
-
-     /*FORMATAÇÃO DO bloco MENU */
-    nav#menu{
-        display: block;
-    }
-    nav#menu ul{
-        list-style: none;
-        text-transform: uppercase;   
-        position:relative;
-        top: -220px;
-        left: -10px;     
-    }
-
-    nav#menu li{
-        display: inline-block;
-        background-color: rgb(181, 165, 204);
-        padding: 6px;
-        margin: 3px;
-        transition: 1s;
-        border-radius: 4px;
-       
-    }
-
-     /* formatação de foto com legenda>> foto membros grupo*/
-    figure.foto-legenda {
-        position: relative;
-        border: 2px solid hsl(0, 22%, 96%);
-        box-shadow:  0 0 1em rgb(172, 115, 115);  
-        width: 718px;
-        height: 540px;
-        left: -20px;
-    }
-
-    p{
-        text-align: justify;
-        text-indent: 50px;
-        font-family: Arial, Helvetica, sans-serif;
-        font-size: 18px;    
-    }
-
-     h2{
-        font-size: 26px;
+        left: 320px;
     }
    
+    
 }
 
+/*==========================CONFIGURAÇÃO GERAL ======================================*/  
+img#bot-menu{
+    border-radius: 5px;
+}  
+    
+img#logo_pagina{
+    position: relative;
+    float: left;        
+}
 
+p{
+    text-align:left;
+    text-indent: 30px;
+    font-family: Arial, Helvetica, sans-serif;     
+}
 
+h1{
+    position: relative;
+    top: 150px;
+    text-align: center;
+}
 
-
-
-
-
-
-
+h2{
+    position: relative;
+    top: 160px;
+    text-align: center;
+}
