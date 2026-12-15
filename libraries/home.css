@@ -59,17 +59,19 @@ div#botao-menu img#bot-menu{
 
 aside {
 
-    width: 30%;
+    width: 25%;
     background-color: aqua;
     border-radius: 8px;
     border: 2px solid brown;
     padding: 10px;
     box-sizing: border-box;
+    
 
 }
 
 main{
     width: 70%;
+    
    
 }
 
