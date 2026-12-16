@@ -17,61 +17,74 @@
     <!-- meta para configurar as função responsiva-->
     <meta name="viewport" content=" width=device--width, initial-scale=1">
     <link rel="stylesheet" href="libraries/home.css"> 
+    <link rel="stylesheet" href="libraries/resposivetablet.css"> 
+    <link rel="stylesheet" href="libraries/responsivephone.css"> 
+    <link rel="stylesheet" href="libraries/responsivedesktop.css"> 
 
 </head>
 <style>
-    iframe {
-        width:100%;
-        height: 100%;
-        border: 1px solid red;
-    }
+
 
 </style>
 
-<body>
-   
+<body>   
    
         <header id="fachada">
-            <nav>
+            <nav id="navfachada">
+                <img id="logo_pagina" src="elementos/headseticone.png">
                 <ul>
-                    <li><a href="home.html">Seleção por Repertório</a></li>
-                    <li><a href="home.html">Ouvir Todas</a></li>
-                
+                <li><a href="home.html">Seleção por Repertório</a></li>
+                <li><a href="home.html">Ouvir Todas</a></li>                
                 </ul>
-            </nav> 
+            </nav>
+
             <div id="botao-menu">
                 <img id="bot-menu" src="elementos/iconemenu.png"><!-- para tela responsiva-->
-            </div> 
-                    
+            </div>
+
         </header>
 
             <aside>
               <h3>Conteúdo relacionado</h3>
               <p>Informações complementares.</p>
+            </aside>
 
-              </aside>
-             <main>
 
-           <hgroup>
-            <h1>Louvores Gravados nos Cultos| ICISP SUL.</h1>
-            <h2>Escolha na lista abaixo e curta!</h2>
+            <main>
+
+            <hgroup id="apresentacao">
+                <h1>Louvores Gravados nos Cultos| ICISP SUL.</h1>
+                <h2>Escolha na lista abaixo e curta!</h2>
             </hgroup>
 
-              <img id="logo_pagina" src="elementos/radio2.png">           
+                        
             
                 <figure id="moldura">
 
-                    <h3>Minha Playlist</h3>
+                    <img id="logo_radio" src="elementos/radio3.jpg">
+
+
+                    <div id="player">                    
 
                     <audio id="musica" controls>
                     <source src="2009-lovers-carvings-bibio.mp3" type="audio/mpeg">
                     </audio>
                     <br>
-                    <button onclick="anterior()">⏮ Anterior</button>
-                    <button onclick="proxima()">⏭ Próxima</button>
+                                       
+                    <figure id="faixaaudio"><p id="status">Faixa 1</p></figure>
 
-                 <p id="status">Faixa 1</p>
-                 </figure> 
+                        
+                    <nav id="botsavanca">
+                        <ul>
+                        <li><button onclick="proxima()">⏭ Próxima</button></li>
+                        <li><button onclick="anterior()">⏮ Anterior</button></li>                       
+                        </ul>
+                    </nav>
+
+                    </div>
+
+                 </figure>
+
             </main>
 
           
