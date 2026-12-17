@@ -69,10 +69,7 @@ div#botao-menu img#bot-menu{
               
     }
     
-    
-  
-
-   
+ 
     .botsavanca {
     position:relative;
     background-color: rgba(41, 36, 32, 0); 
@@ -112,42 +109,29 @@ a{
 }
 
 
-
-
-
 p{
     text-align:left;
     text-indent: 30px;
-    font-family: Arial, Helvetica, sans-serif;     
+    font-family: Arial, Helvetica, sans-serif; 
+    font-size: 14px;         
 }
 
 h1{
     position: relative;
     top: 150px;
     text-align: center;
+    margin-top: 50px;
+    font-size: 25px;
 }
 
 h2{
     position: relative;
     top: 160px;
     text-align: center;
+    font-size: 23px;
 }
 
- p{      
-      font-size: 14px;         
-    }
-
-    h1{
-        margin-top: 50px;
-        font-size: 25px;
-    }
-    
-    h2{
-        font-size: 23px;
-    }
-
-
-
+ 
 aside {
 
     width: 25%;
