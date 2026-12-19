@@ -1,185 +1,218 @@
-/* tablet =============================================================*/
-@media only screen and (min-width: 768px) and (max-width: 1023px){
-    nav{width: 100%; height: 60px;}
-    nav li{
-        
+
+/* TABLET ============================================================= */
+
+@media only screen and (min-width: 768px) and (max-width: 1023px) {
+
+    /* CONFIGURAÇÃO GERAL */
+
+    * {
+        box-sizing: border-box;
+    }
+
+    /* MENU PRINCIPAL */
+
+    nav {
+        width: 100%;
+        height: 3.75rem;
+    }
+
+    nav li {
         position: relative;
-        float: right;        
-        top: 0px;
+        float: right;
         width: 30%;
-        height: 35px;
+        height: 2.1875rem;
         color: rgb(15, 15, 15);
         background-color: rgb(201, 201, 194);
-        margin: 20px;
-        padding-right: 8px;
+        margin: 1.25rem;
+        padding-right: 0.5rem;
         text-align: center;
     }
 
+    /* BOTÃO DO MENU */
 
-
-    img#bot-menu{
-        position: absolute;
-        top: 50px;        
-        right: 20px; 
-        max-width: 70px; 
+    img#bot-menu {
         display: none;
-       
-        }
-
-    div#botao-menu img#bot-menu{
-    float: right;
-    position: relative;
-   
-}
-
-
- 
-    img#logo_pagina{
-            position: absolute;
-            top: 10px;
-            left: 20px; 
-            max-width: 140px; 
-            
-    }
-
-     img#logo_radio{
-            position:absolute;
-            top: 0px;
-            left:0px;
-            max-width: 510px; 
-           
-      
-    }
-
-    figure#moldura{    
-        position: relative;
-        border: 4px solid hsl(0, 22%, 96%);       
-        box-shadow:  0 0 1em rgb(95, 141, 34);  
-        width: 515px;
-        height: 290px;
-        left: 0px;    
-        margin-top: 100px;
-        margin-bottom: 50px;
-        background-color: rgb(144, 144, 146);   
-    }
-
-     div#player{
         position: absolute;
-        top: 150px;
-        left:100px;
-
-       }
-
-    
-    figure#faixaaudio{    
-        position: relative;
-        border: 2px solid hsla(0, 20%, 96%, 0.01); 
-        border-radius:4px;      
-        box-shadow:  0 0 1em rgb(60, 46, 182);  
-        width: 280px;
-        height: 30px;
-        top: 0px;
-        left:-30px;
-        margin-top: 0px;
-        margin-bottom: 0px;
-        background-color: rgb(240, 133, 101); 
-              
+        top: 3.125rem;
+        right: 1.25rem;
+        max-width: 4.375rem;
+        width: 100%;
+        height: auto;
     }
+
+    div#botao-menu img#bot-menu {
+        float: right;
+        position: relative;
+    }
+
+    /* LOGOTIPO */
+
+    img#logo_pagina {
+        position: absolute;
+        top: 0.625rem;
+        left: 1.25rem;
+        max-width: 8.75rem;
+        width: 100%;
+        height: auto;
+    }
+
+    img#logo_radio {
+        position: absolute;
+        top: 0;
+        left: 0;
+        max-width: 31.875rem;
+        width: 100%;
+        height: auto;
+    }
+
+    /* MOLDURA PRINCIPAL */
+
+    figure#moldura {
+        position: relative;
+        border: 0.25rem solid hsl(0, 22%, 96%);
+        box-shadow: 0 0 1em rgb(95, 141, 34);
+
+        width: min(100%, 32.1875rem);
+        aspect-ratio: 515 / 290;
+        height: auto;
+
+        left: 0;
+        margin-top: 6.25rem;
+        margin-bottom: 3.125rem;
+
+        background-color: rgb(144, 144, 146);
+    }
+
+    /* PLAYER */
+
+    div#player {
+        position: absolute;
+        top: 9.375rem;
+        left: 6.25rem;
+    }
+
+    /* FAIXA DE ÁUDIO */
+
+    figure#faixaaudio {
+        position: relative;
+
+        border: 0.125rem solid hsla(0, 20%, 96%, 0.01);
+        border-radius: 0.25rem;
+
+        box-shadow: 0 0 1em rgb(60, 46, 182);
+
+        width: min(100%, 17.5rem);
+        min-height: 1.875rem;
+        height: auto;
+
+        top: 0;
+        left: -1.875rem;
+
+        margin-top: 0;
+        margin-bottom: 0;
+
+        background-color: rgb(240, 133, 101);
+    }
+
+    /* BOTÕES DE AVANÇAR */
 
     .botsavanca {
-    position:relative;
-    background-color: rgba(39, 156, 84, 0); 
-    top: -150px;
-    left:-50px;
-      
-}
+        position: relative;
+        background-color: rgba(39, 156, 84, 0);
 
-    .botsavanca li {
-    display: inline-block;
-        width: auto;
-        padding: 10px 40px;
-        margin: 0;
-        background-color: rgba(39, 156, 84, 0); 
+        top: -9.375rem;
+        left: -3.125rem;
     }
 
-#navfachada{
-    height: 70px;
+    .botsavanca li {
+        display: inline-block;
+        width: auto;
+        padding: 0.625rem 2.5rem;
+        margin: 0;
+        background-color: rgba(39, 156, 84, 0);
+    }
+
+    /* NAVEGAÇÃO DA FACHADA */
+
+    #navfachada {
+        height: 4.375rem;
+    }
+
+    #navfachada li {
+        border: 0.0625rem solid rgb(221, 218, 14);
+        border-radius: 0.25rem;
+        background-color: rgb(221, 220, 216);
+        font-size: 0.9375rem;
+    }
+
+    #navfachada li:hover {
+        background-color: yellow;
+    }
+
+    /* LISTAS */
+
+    ul {
+        margin: 0;
+        padding: 0.125rem;
+        list-style: none;
+    }
+
+    /* LINKS */
+
+    a {
+        color: rgb(63, 41, 7);
+        font-family: 'Franklin Gothic Medium',
+                     'Arial Narrow', Arial, sans-serif;
+    }
+
+    /* PARÁGRAFOS */
+
+    p {
+        text-align: left;
+        text-indent: 0.625rem;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    /* TÍTULOS */
+
+    h1 {
+        text-align: center;
+        font-size: 1.125rem;
+    }
+
+    h2 {
+        text-align: center;
+        font-size: 0.9375rem;
+    }
+
+    /* AGRUPAMENTO DE TÍTULOS */
+
+    hgroup {
+        position: relative;
+        margin: 0;
+        top: 1.875rem;
+        height: 1.25rem;
+    }
+
+    /* BARRA LATERAL */
+
+    aside {
+        width: 15%;
+        background-color: aqua;
+        border-radius: 0.5rem;
+        border: 0.125rem solid brown;
+        padding: 0.625rem;
+        margin: 0.625rem;
+    }
+
+    /* CONTEÚDO PRINCIPAL */
+
+    main {
+        width: 75%;
+        margin: 0.625rem;
+        padding: 0.625rem;
+    }
+
 }
 
-
-#navfachada li{   
-    border: 1px solid rgb(221, 218, 14);  
-    border-radius: 4px; 
-    background-color: rgb(221, 220, 216);
-    font-size: 15px;        
-}
-
-#navfachada li:hover{
-    background-color: yellow;
-}
-
-
-ul{
-    margin: 0px;
-    padding: 2px;
-    list-style: none;   
-}
-
-
-a{
-    color: rgb(63, 41, 7);
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-}
-
-p{
-    text-align:left;
-    text-indent: 10px;
-    font-family: Arial, Helvetica, sans-serif;     
-}
-
-h1{
-    
-    text-align: center;
-    font-size: 18px;
-}
-
-h2{
-    
-    text-align: center;
-    font-size: 15px;
-}
-
-hgroup{
-    position:relative;
-    margin:0px;
-    top:30px;
-    height:20px;
-}
-
-aside {
-
-    width: 15%;
-    background-color: aqua;
-    border-radius: 8px;
-    border: 2px solid brown;
-    padding: 10px;
-    box-sizing: border-box;
-    margin:10px;
-    padding:10px;
-    
-}
-
-main{
-    width: 75%;
-    margin:10px;
-    padding:10px;
-    
-   
-}
-
-
-
-
-
-/*====================fim===========================*/
-}
+/* ==================== FIM TABLET ==================== */
